@@ -15,9 +15,10 @@ jobs:
          run: echo "Third step of job 02"
        - name: check sw installations
          run:
-           git --version
-           node --version
-           npm --version  
+           run: |
+             git --version
+             node --version
+             npm --version 
    job03:
      runs-on: ubuntu-latest
      steps:
