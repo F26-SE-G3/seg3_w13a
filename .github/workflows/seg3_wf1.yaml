@@ -11,6 +11,10 @@ jobs:
    job02:
      runs-on: ubuntu-latest
      steps:
-       - name: Working Step
-         run: echo "Third step of wf"
-       - run: echo "Forth step in wf."
+       - name: Step 01
+         run: echo "Third step of job 02"
+       - name: check sw installations
+         run:
+           git --version
+           node --version
+           npm --version
